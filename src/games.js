@@ -88,6 +88,7 @@ export const games = [
   {
     id: 'a-way-out-of-words',
     title: 'A Way Out of Words',
+    detailTitle: 'A Way Out of Words / 빈 사전으로 세상을 다시 쓰는 법',
     genre: '언어 해독 퍼즐',
     color: '#9cbeca',
     description: '기억을 잃고 깨어난 연구실에서, 장치에 적힌 낯선 언어를 해독해 출구를 여는 포인트 앤 클릭 퍼즐.\n데모에서는 프롤로그부터 1장 연구실 탈출까지 플레이할 수 있습니다.',
@@ -112,6 +113,7 @@ export const games = [
   {
     id: 'spells-under-review',
     title: 'Spells Under Review',
+    detailTitle: 'Spells Under Review / 마법 검증실은 이쪽입니다',
     genre: '검증 퍼즐',
     color: '#d6bb7f',
     description: '제출된 마법이 설명서대로 동작하는지 확인하는 검증 퍼즐.\n보드의 상황을 바꿔 가며 마법을 시험하고, 설명과 다르게 동작하는 순간을 찾아 결함 도장을 찍으세요.',

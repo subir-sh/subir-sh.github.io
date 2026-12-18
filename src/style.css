@@ -69,7 +69,7 @@ h1,h2,p{margin:0}
 /* Description | Screenshots, then the full-width manual */
 .detail{--detail-columns:minmax(280px,.9fr) minmax(0,1.25fr);padding:26px 0 34px;display:grid;grid-template-columns:var(--detail-columns);gap:26px var(--gap);align-items:start}
 .game-copy{min-width:0;padding-top:5px;grid-column:1;grid-row:1}
-.game-copy h1{font-size:clamp(29px,3vw,43px);line-height:1.1;letter-spacing:-1.4px;font-weight:600;text-wrap:balance;overflow-wrap:anywhere}
+.game-copy h1{font-size:clamp(29px,3vw,43px);line-height:1.1;letter-spacing:-1.4px;font-weight:600;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 .detail-genre{font-size:13px;line-height:1.5;color:var(--muted);margin-top:10px}
 .description{font-size:15px;line-height:1.9;color:#4f584e;word-break:keep-all;white-space:pre-line;margin-top:21px;max-width:650px}
 .play-area{margin-top:23px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
