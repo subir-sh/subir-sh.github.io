@@ -41,9 +41,10 @@ export const games = [
     play: 'https://subir-sh.itch.io/synthex',
     environment: 'PC / 마우스',
     images: [
-      { src: 'synthex-queen-battle.webp', size: [1600, 900], frame: [71, 0, 1527, 900], alt: 'Synthex: 유리 여왕을 상대하며 원소 손패와 장착 마법을 사용하는 전투 화면' },
-      { src: 'synthex-map.webp', size: [1280, 720], frame: [57, 0, 1222, 720], alt: 'Synthex: 전투와 휴식, 상점으로 이어지는 첫 번째 막의 지도' },
-      { src: 'synthex-spellbook.webp', size: [1600, 900], frame: [71, 0, 1527, 900], alt: 'Synthex: 원소 조합과 효과를 살펴보고 장착하는 마법서' },
+      { src: 'synthex-title.webp', size: [1280, 720], alt: 'Synthex: 불, 물, 흙을 쓰는 세 인물이 나란히 있는 데모 시작 화면' },
+      { src: 'synthex-battle.webp', size: [1280, 720], alt: 'Synthex: 껍질짐승을 상대하며 불 원소 두 개로 화염창을 준비한 전투 화면' },
+      { src: 'synthex-map.webp', size: [1280, 720], alt: 'Synthex: 협곡을 따라 전투와 상점으로 이어지는 첫 번째 막의 지도' },
+      { src: 'synthex-spellbook.webp', size: [1280, 720], alt: 'Synthex: 펼친 마법서에서 원소 조합과 마법 효과를 살펴보는 화면' },
     ],
     steps: ['손패에서 재료로 쓸 원소와 사용할 마법을 클릭합니다.', '대상이 필요한 마법은 드래그해 조준합니다.\n남은 원소로 계속 시전할 수 있습니다.', '행동을 마치면 화면의 턴 종료 버튼을 누릅니다.\n전투 사이에 덱과 장착 마법을 정비하세요.'],
     controls: [],
