@@ -111,7 +111,7 @@ export const games = [
   },
   {
     id: 'spells-under-review',
-    title: '마법 검증실은 이쪽입니다',
+    title: 'Spells Under Review',
     genre: '검증 퍼즐',
     color: '#d6bb7f',
     description: '제출된 마법이 설명서대로 동작하는지 확인하는 검증 퍼즐.\n보드의 상황을 바꿔 가며 마법을 시험하고, 설명과 다르게 동작하는 순간을 찾아 결함 도장을 찍으세요.',
